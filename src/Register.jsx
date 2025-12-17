@@ -14,6 +14,7 @@ function Register(){
                 <input placeholder="password" required/>
                 <button type="submit">Crear cuenta</button>
             </form>
+            <Link to='/login'>¿ya tienes cuenta?</Link>
         </div>
     )
 }

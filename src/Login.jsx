@@ -13,7 +13,7 @@ function Login(){
             <input placeholder="ingrese password" required/>
             <button type="submit">ingresar</button>
            </form>
-           <Link to='/'>¿no tines cuenta?</Link>
+           <Link to='/register'>¿no tines cuenta?</Link>
 
         </div>
     )
